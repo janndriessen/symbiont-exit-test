@@ -1,1 +1,2 @@
 restart test
+kill test
